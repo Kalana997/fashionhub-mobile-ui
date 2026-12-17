@@ -58,13 +58,13 @@ git clone https://github.com/Kalana997/fashionhub-mobile-ui.git
 Navigate to the project
 
 ```bash
-cd fashionhub-mobile-ui
+cd fashionhub-mobile-ui/fashionhub-mobile-ui-main
 ```
 
 Install dependencies
 
 ```bash
-npm install
+npm ci
 ```
 
 Run the development server
@@ -78,18 +78,6 @@ Open your browser
 ```text
 http://localhost:3000
 ```
-
----
-
-## 📸 Screenshots
-
-Add screenshots of:
-
-- Home Page
-- Product Listing
-- Product Details
-- Shopping Cart
-- Login Page
 
 ---
 
